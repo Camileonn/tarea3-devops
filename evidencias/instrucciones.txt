@@ -1,0 +1,5 @@
+INSTRUCCIONES PARA LA ENTREGA:
+1. Asegúrate de que los despliegues hayan finalizado correctamente en GitHub Actions.
+2. Ingresa al portal de Azure y verifica los recursos desplegados y sus URLs en los Outputs de Terraform.
+3. Toma una captura de pantalla de la página funcionando en Azure Static Web Apps y guárdala como 'static.pdf' en esta carpeta.
+4. Toma una captura de pantalla de la página funcionando en Azure App Service (Web App for Containers) y guárdala como 'webapp.pdf' en esta carpeta.

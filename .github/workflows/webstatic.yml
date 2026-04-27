@@ -26,4 +26,4 @@ jobs:
           action: "upload"
           app_location: "/app/src" # Origen de la app
           api_location: "" 
-          output_location: "" 
+          output_location: "build" 
